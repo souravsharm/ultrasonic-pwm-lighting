@@ -1,6 +1,6 @@
 # Distance-controlled LED brightness on Raspberry Pi
 
-SIT210 Task 7.3D · Python · RPi.GPIO · Pulse-width modulation
+Python · RPi.GPIO · Pulse-width modulation
 
 [View the Python implementation](code.py)
 
